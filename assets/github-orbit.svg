@@ -357,7 +357,7 @@
         <tspan class="bullet-sep"> • </tspan>
         <tspan>Primary: Java</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>10 Repositories</tspan>
+        <tspan>11 Repositories</tspan>
       </text>
 
       <!-- Metric Pills on the right (if enabled) -->
@@ -558,7 +558,7 @@
 
           <!-- Repo Name -->
           <text x="12" y="18" style="font-size: 11px; font-weight: 700; fill: var(--color-text-primary);">
-            atlas-
+            sportslab-devops
           </text>
 
           <!-- Stars and Forks -->
@@ -646,6 +646,50 @@
 
           <!-- Repo Name -->
           <text x="12" y="18" style="font-size: 11px; font-weight: 700; fill: var(--color-text-primary);">
+            atlas-
+          </text>
+
+          <!-- Stars and Forks -->
+          <text x="234" y="18" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-muted);">
+            ★ 0  ⑂ 0
+          </text>
+
+          <!-- Description -->
+          <text x="12" y="34" style="font-size: 9.5px; fill: var(--color-text-secondary);">
+            No description provided.
+          </text>
+
+          <!-- Language Pill & Activity Meter -->
+          <g transform="translate(12, 46)">
+            <circle cx="3" cy="7" r="3.5" fill="#64748B" />
+            <text x="11" y="10" style="font-size: 9px; font-weight: 600; fill: var(--color-text-muted);">
+              Markdown
+            </text>
+
+            <!-- Activity bar on right -->
+            <g transform="translate(150, 4)">
+              <rect width="60" height="4" rx="2" fill="var(--color-badge-bg)" />
+              <rect width="27.0" height="4" rx="2" fill="#64748B" />
+            </g>
+          </g>
+        </g>
+      
+        <g transform="translate(256, 102)">
+          <!-- Card Container -->
+          <rect
+            width="244"
+            height="74"
+            rx="8"
+            fill="var(--color-card-bg)"
+            stroke="var(--color-card-border)"
+            stroke-width="1"
+          />
+
+          <!-- Color Indicator Strip -->
+          <rect x="0" y="8" width="3" height="58" rx="1.5" fill="#64748B" />
+
+          <!-- Repo Name -->
+          <text x="12" y="18" style="font-size: 11px; font-weight: 700; fill: var(--color-text-primary);">
             vaymous-showcase
           </text>
 
@@ -674,7 +718,7 @@
           </g>
         </g>
       
-        <g transform="translate(256, 102)">
+        <g transform="translate(0, 186)">
           <!-- Card Container -->
           <rect
             width="244"
@@ -718,7 +762,7 @@
           </g>
         </g>
       
-        <g transform="translate(0, 186)">
+        <g transform="translate(256, 186)">
           <!-- Card Container -->
           <rect
             width="244"
@@ -762,7 +806,7 @@
           </g>
         </g>
       
-        <g transform="translate(256, 186)">
+        <g transform="translate(0, 270)">
           <!-- Card Container -->
           <rect
             width="244"
@@ -806,7 +850,7 @@
           </g>
         </g>
       
-        <g transform="translate(0, 270)">
+        <g transform="translate(256, 270)">
           <!-- Card Container -->
           <rect
             width="244"
@@ -849,50 +893,6 @@
             </g>
           </g>
         </g>
-      
-        <g transform="translate(256, 270)">
-          <!-- Card Container -->
-          <rect
-            width="244"
-            height="74"
-            rx="8"
-            fill="var(--color-card-bg)"
-            stroke="var(--color-card-border)"
-            stroke-width="1"
-          />
-
-          <!-- Color Indicator Strip -->
-          <rect x="0" y="8" width="3" height="58" rx="1.5" fill="#b07219" />
-
-          <!-- Repo Name -->
-          <text x="12" y="18" style="font-size: 11px; font-weight: 700; fill: var(--color-text-primary);">
-            spring-boot-rest-…
-          </text>
-
-          <!-- Stars and Forks -->
-          <text x="234" y="18" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-muted);">
-            ★ 0  ⑂ 0
-          </text>
-
-          <!-- Description -->
-          <text x="12" y="34" style="font-size: 9.5px; fill: var(--color-text-secondary);">
-            No description provided.
-          </text>
-
-          <!-- Language Pill & Activity Meter -->
-          <g transform="translate(12, 46)">
-            <circle cx="3" cy="7" r="3.5" fill="#b07219" />
-            <text x="11" y="10" style="font-size: 9px; font-weight: 600; fill: var(--color-text-muted);">
-              Java
-            </text>
-
-            <!-- Activity bar on right -->
-            <g transform="translate(150, 4)">
-              <rect width="60" height="4" rx="2" fill="var(--color-badge-bg)" />
-              <rect width="18.0" height="4" rx="2" fill="#b07219" />
-            </g>
-          </g>
-        </g>
       </g>
       
     <g class="footer-group">
@@ -930,7 +930,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-07
+          ✦ github-profile-orbit • 2026-12-14
         </text>
       </g>
     </g>
