@@ -355,7 +355,7 @@
       <text x="0" y="44" class="subtitle-text">
         <tspan class="rank-badge">DevOps &amp; Cloud Engineer | Full-Stack Developer</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>Primary: Java</tspan>
+        <tspan>Primary: TypeScript</tspan>
         <tspan class="bullet-sep"> • </tspan>
         <tspan>12 Repositories</tspan>
       </text>
@@ -371,7 +371,7 @@
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="128" y="16" text-anchor="middle" class="metric-label">COMMITS</text>
-        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 18</text>
+        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 22</text>
 
         <!-- Forks Pill -->
         <rect x="176" y="0" width="76" height="36" rx="8" class="metric-pill-bg" />
@@ -381,7 +381,7 @@
         <!-- Languages Pill -->
         <rect x="260" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="300" y="16" text-anchor="middle" class="metric-label">LANGUAGES</text>
-        <text x="300" y="30" text-anchor="middle" class="metric-val">❖ 7</text>
+        <text x="300" y="30" text-anchor="middle" class="metric-val">❖ 9</text>
       </g>
       
     </g>
@@ -392,87 +392,87 @@
       </text>
     
         <g transform="translate(0, 22)">
-          <circle cx="5" cy="5" r="4" fill="#b07219" />
+          <circle cx="5" cy="5" r="4" fill="#3178c6" />
           <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
-            Java
+            TypeScript
           </text>
           <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
-            84.9% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(2 repos)</tspan>
+            82.3% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
           </text>
           <!-- Track -->
           <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
           <!-- Fill -->
-          <rect x="0" y="16" width="237.7" height="6" rx="3" fill="#b07219" />
+          <rect x="0" y="16" width="230.4" height="6" rx="3" fill="#3178c6" />
         </g>
       
         <g transform="translate(0, 58)">
+          <circle cx="5" cy="5" r="4" fill="#fcb32c" />
+          <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
+            MDX
+          </text>
+          <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
+            6.5% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
+          </text>
+          <!-- Track -->
+          <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
+          <!-- Fill -->
+          <rect x="0" y="16" width="18.2" height="6" rx="3" fill="#fcb32c" />
+        </g>
+      
+        <g transform="translate(0, 94)">
           <circle cx="5" cy="5" r="4" fill="#f1e05a" />
           <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
             JavaScript
           </text>
           <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
-            8.4% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
+            6.3% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(2 repos)</tspan>
           </text>
           <!-- Track -->
           <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
           <!-- Fill -->
-          <rect x="0" y="16" width="23.5" height="6" rx="3" fill="#f1e05a" />
+          <rect x="0" y="16" width="17.6" height="6" rx="3" fill="#f1e05a" />
         </g>
       
-        <g transform="translate(0, 94)">
+        <g transform="translate(0, 130)">
+          <circle cx="5" cy="5" r="4" fill="#b07219" />
+          <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
+            Java
+          </text>
+          <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
+            4.6% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(2 repos)</tspan>
+          </text>
+          <!-- Track -->
+          <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
+          <!-- Fill -->
+          <rect x="0" y="16" width="12.9" height="6" rx="3" fill="#b07219" />
+        </g>
+      
+        <g transform="translate(0, 166)">
           <circle cx="5" cy="5" r="4" fill="#3572A5" />
           <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
             Python
           </text>
           <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
-            3.6% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
+            0.2% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
           </text>
           <!-- Track -->
           <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
           <!-- Fill -->
-          <rect x="0" y="16" width="10.1" height="6" rx="3" fill="#3572A5" />
+          <rect x="0" y="16" width="4.0" height="6" rx="3" fill="#3572A5" />
         </g>
       
-        <g transform="translate(0, 130)">
+        <g transform="translate(0, 202)">
           <circle cx="5" cy="5" r="4" fill="#384d54" />
           <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
             Dockerfile
           </text>
           <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
-            1.7% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(2 repos)</tspan>
+            0.1% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(2 repos)</tspan>
           </text>
           <!-- Track -->
           <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
           <!-- Fill -->
-          <rect x="0" y="16" width="4.8" height="6" rx="3" fill="#384d54" />
-        </g>
-      
-        <g transform="translate(0, 166)">
-          <circle cx="5" cy="5" r="4" fill="#e34c26" />
-          <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
-            HTML
-          </text>
-          <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
-            0.8% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
-          </text>
-          <!-- Track -->
-          <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
-          <!-- Fill -->
-          <rect x="0" y="16" width="4.0" height="6" rx="3" fill="#e34c26" />
-        </g>
-      
-        <g transform="translate(0, 202)">
-          <circle cx="5" cy="5" r="4" fill="#663399" />
-          <text x="16" y="9" style="font-size: 11px; font-weight: 600; fill: var(--color-text-primary);">
-            CSS
-          </text>
-          <text x="280" y="9" text-anchor="end" style="font-size: 10px; font-weight: 600; fill: var(--color-text-secondary);">
-            0.4% <tspan style="fill: var(--color-text-muted); font-size: 9px;">(1 repos)</tspan>
-          </text>
-          <!-- Track -->
-          <rect x="0" y="16" width="280" height="6" rx="3" fill="var(--color-badge-bg)" />
-          <!-- Fill -->
-          <rect x="0" y="16" width="4.0" height="6" rx="3" fill="#663399" />
+          <rect x="0" y="16" width="4.0" height="6" rx="3" fill="#384d54" />
         </g>
       
         <g transform="translate(0, 246)">
@@ -554,7 +554,7 @@
           />
 
           <!-- Color Indicator Strip -->
-          <rect x="0" y="8" width="3" height="58" rx="1.5" fill="#64748B" />
+          <rect x="0" y="8" width="3" height="58" rx="1.5" fill="#3178c6" />
 
           <!-- Repo Name -->
           <text x="12" y="18" style="font-size: 11px; font-weight: 700; fill: var(--color-text-primary);">
@@ -573,15 +573,15 @@
 
           <!-- Language Pill & Activity Meter -->
           <g transform="translate(12, 46)">
-            <circle cx="3" cy="7" r="3.5" fill="#64748B" />
+            <circle cx="3" cy="7" r="3.5" fill="#3178c6" />
             <text x="11" y="10" style="font-size: 9px; font-weight: 600; fill: var(--color-text-muted);">
-              Markdown
+              TypeScript
             </text>
 
             <!-- Activity bar on right -->
             <g transform="translate(150, 4)">
               <rect width="60" height="4" rx="2" fill="var(--color-badge-bg)" />
-              <rect width="36.0" height="4" rx="2" fill="#64748B" />
+              <rect width="36.0" height="4" rx="2" fill="#3178c6" />
             </g>
           </g>
         </g>
@@ -669,7 +669,7 @@
             <!-- Activity bar on right -->
             <g transform="translate(150, 4)">
               <rect width="60" height="4" rx="2" fill="var(--color-badge-bg)" />
-              <rect width="36.0" height="4" rx="2" fill="#64748B" />
+              <rect width="27.0" height="4" rx="2" fill="#64748B" />
             </g>
           </g>
         </g>
@@ -897,40 +897,40 @@
       
     <g class="footer-group">
       <!-- Spectrum Bar -->
-      <rect x="32.0" y="502" width="709.8" height="6" rx="2" fill="#b07219" /><rect x="743.3" y="502" width="70.2" height="6" rx="2" fill="#f1e05a" /><rect x="815.0" y="502" width="30.1" height="6" rx="2" fill="#3572A5" /><rect x="846.6" y="502" width="14.2" height="6" rx="2" fill="#384d54" /><rect x="862.3" y="502" width="6.7" height="6" rx="2" fill="#e34c26" />
+      <rect x="32.0" y="502" width="688.0" height="6" rx="2" fill="#3178c6" /><rect x="721.5" y="502" width="54.3" height="6" rx="2" fill="#fcb32c" /><rect x="777.4" y="502" width="52.7" height="6" rx="2" fill="#f1e05a" /><rect x="831.5" y="502" width="38.5" height="6" rx="2" fill="#b07219" /><rect x="871.5" y="502" width="1.7" height="6" rx="2" fill="#3572A5" />
 
       <!-- Legend Items -->
       
         <g transform="translate(32.0, 520)">
-          <circle cx="4" cy="4" r="4" fill="#b07219" />
-          <text x="14" y="8" class="legend-text">Java <tspan class="legend-pct">84.9%</tspan></text>
+          <circle cx="4" cy="4" r="4" fill="#3178c6" />
+          <text x="14" y="8" class="legend-text">TypeScript <tspan class="legend-pct">82.3%</tspan></text>
         </g>
       
-        <g transform="translate(122.0, 520)">
-          <circle cx="4" cy="4" r="4" fill="#f1e05a" />
-          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">8.4%</tspan></text>
+        <g transform="translate(157.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#fcb32c" />
+          <text x="14" y="8" class="legend-text">MDX <tspan class="legend-pct">6.5%</tspan></text>
         </g>
       
         <g transform="translate(247.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#f1e05a" />
+          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">6.3%</tspan></text>
+        </g>
+      
+        <g transform="translate(372.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#b07219" />
+          <text x="14" y="8" class="legend-text">Java <tspan class="legend-pct">4.6%</tspan></text>
+        </g>
+      
+        <g transform="translate(462.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#3572A5" />
-          <text x="14" y="8" class="legend-text">Python <tspan class="legend-pct">3.6%</tspan></text>
-        </g>
-      
-        <g transform="translate(340.0, 520)">
-          <circle cx="4" cy="4" r="4" fill="#384d54" />
-          <text x="14" y="8" class="legend-text">Dockerfile <tspan class="legend-pct">1.7%</tspan></text>
-        </g>
-      
-        <g transform="translate(465.0, 520)">
-          <circle cx="4" cy="4" r="4" fill="#e34c26" />
-          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">0.8%</tspan></text>
+          <text x="14" y="8" class="legend-text">Python <tspan class="legend-pct">0.2%</tspan></text>
         </g>
       
 
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-21
+          ✦ github-profile-orbit • 2026-12-28
         </text>
       </g>
     </g>
